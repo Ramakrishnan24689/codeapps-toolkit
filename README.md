@@ -1,6 +1,8 @@
 # CodeApps Toolkit
 
-> Comprehensive toolkit for Power Apps Code Apps development with specialized agents, workflow skills, and code generation tools.
+![CodeApps Toolkit Banner](media/Plugin-Banner.png)
+
+> Comprehensive toolkit for Power Apps Code Apps development with specialized agents, agent skills and sub-agents, and code generation tools.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](CHANGELOG.md)
@@ -11,7 +13,7 @@
 
 ## Overview
 
-The **CodeApps Toolkit** is a Claude Code plugin that provides specialized agents, workflow automation, and code generation tools for building Power Apps Code Apps—custom web applications built with React + TypeScript that run within Power Apps using the Power Platform SDK.
+The **CodeApps Toolkit** is a Claude Code plugin that provides specialized agents, sub-agents for workflow automation, and code generation tools for building Power Apps Code Apps—custom web applications built with React + TypeScript that run within Power Apps using the Power Platform SDK.
 
 ## Prerequisites
 
@@ -21,14 +23,14 @@ Before installing the CodeApps Toolkit, ensure you have the following:
 - **Node.js** (LTS version 18.x or higher)
 - **Power Platform CLI (PAC CLI)** (latest version)
   - Download: https://aka.ms/PowerPlatformCLI
-  - Verify with: `pac --version`
+  - Verify with: `pac`
 - **Git** (for cloning the plugin)
 - **Power Platform Environment** with Code Apps feature enabled
   - [Enable Code Apps on your environment](https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview#enable-code-apps-on-a-power-platform-environment)
 - **Power Apps Premium License** (required for Code Apps)
 
 ### Recommended
-- **Visual Studio Code** with Power Platform extension
+- **Visual Studio Code** with [Power Platform Tools extension](https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode)
 - **Microsoft 365 Developer Account** (for testing)
 - Basic knowledge of React and TypeScript
 
@@ -39,7 +41,7 @@ Before installing the CodeApps Toolkit, ensure you have the following:
 node --version  # Should be v18.x or higher
 
 # Check PAC CLI installation
-pac --version   # Should show latest version
+pac             # Should show version info and available commands
 
 # Check Git installation
 git --version
@@ -67,7 +69,7 @@ Code generation skills include production-ready TypeScript templates with:
 - **codeapps-connector**: Power Platform connector specialist
 - **codeapps-deploy**: Deployment and ALM specialist
 
-### Workflow Skills
+### Agent Skills
 
 - **init-codeapp**: Initialize new projects with proper configuration
 - **add-datasource**: Add Dataverse tables or connectors
@@ -189,7 +191,7 @@ Deploy my app to Power Platform
 
 **Single Prompt:**
 ```
-Build me a Code App for contacts management using the standard Dataverse contact table.
+Build me a Power Apps Code App for contacts management using the standard Dataverse contact table.
 Show contact full names, email addresses, and phone numbers.
 Include a list view to display all contacts and a form view to add or edit contacts.
 ```
@@ -215,7 +217,7 @@ Include a list view to display all contacts and a form view to add or edit conta
 
 **Single Prompt:**
 ```
-Build me a Code App for document management that connects to SharePoint.
+Build me a Power Apps Code App for document management that connects to SharePoint.
 Connect to the Shared Documents library at
 https://contoso.sharepoint.com/teams/rrdev/Shared%20Documents
 and allow users to list files, view file details, and upload new documents.
@@ -277,7 +279,7 @@ graph LR
 You can also let the **codeapps-expert** agent coordinate everything:
 
 ```
-I want to build a Code App for todos that uses Dataverse
+I want to build a Power Apps Code App for todos that uses Dataverse
 ```
 
 The expert agent will:
@@ -295,8 +297,8 @@ The plugin uses specialized agents for focused tasks:
 
 | Agent | Use When | Example |
 |-------|----------|---------|
-| codeapps-expert | Need guidance or complex workflows | "Help me build a Code App" |
-| codeapps-init | Creating new projects | "Initialize a new Code App" |
+| codeapps-expert | Need guidance or complex workflows | "Help me build a Power Apps Code App" |
+| codeapps-init | Creating new projects | "Initialize a new Power Apps Code App" |
 | codeapps-dataverse | Working with Dataverse | "Add the Accounts table" |
 | codeapps-connector | Adding connectors | "Connect to SQL Server" |
 | codeapps-deploy | Deploying apps | "Deploy to production" |
@@ -307,7 +309,7 @@ Claude automatically delegates to the right agent based on your request. You don
 
 ## Skills Reference
 
-### Workflow Skills
+### Agent Skills and Sub-Agents
 
 #### `/init-codeapp <app-name>`
 

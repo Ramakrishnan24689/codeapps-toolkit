@@ -5,14 +5,14 @@
     "email": "ramakrishnan24689@example.com"
   },
   "metadata": {
-    "description": "Official marketplace for CodeApps Toolkit - comprehensive Power Apps Code Apps development tools",
+    "description": "Official marketplace for CodeApps Toolkit - Claude Code plugin for Power Apps Code Apps development",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "codeapps-toolkit",
       "source": "./",
-      "description": "Comprehensive toolkit for Power Apps Code Apps development with specialized agents, workflow skills, and code generation tools",
+      "description": "Claude Code plugin for Power Apps Code Apps development with specialized agents, workflow skills, and code generation tools",
       "version": "1.0.0",
       "author": {
         "name": "Ramakrishnan Raman"

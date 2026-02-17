@@ -1,6 +1,6 @@
 {
   "name": "codeapps-toolkit",
-  "description": "Comprehensive toolkit for Power Apps Code Apps development - specialized agents, workflow skills, and code generation for React + TypeScript + Power Platform",
+  "description": "Claude Code plugin for Power Apps Code Apps development - specialized agents, workflow skills, and code generation for React + TypeScript + Power Platform",
   "version": "1.0.0",
   "author": {
     "name": "Ramakrishnan Raman"

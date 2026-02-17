@@ -1,0 +1,38 @@
+{
+  "name": "codeapps-toolkit",
+  "owner": {
+    "name": "Ramakrishnan Raman",
+    "email": "ramakrishnan24689@example.com"
+  },
+  "metadata": {
+    "description": "Official marketplace for CodeApps Toolkit - comprehensive Power Apps Code Apps development tools",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "codeapps-toolkit",
+      "source": "./",
+      "description": "Comprehensive toolkit for Power Apps Code Apps development with specialized agents, workflow skills, and code generation tools",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ramakrishnan Raman"
+      },
+      "homepage": "https://github.com/ramakrishnan24689/codeapps-toolkit#readme",
+      "repository": "https://github.com/ramakrishnan24689/codeapps-toolkit",
+      "license": "MIT",
+      "keywords": [
+        "power-apps",
+        "code-apps",
+        "power-platform",
+        "dataverse",
+        "react",
+        "typescript",
+        "fluent-ui",
+        "react-query",
+        "code-generation",
+        "workflow-automation"
+      ],
+      "category": "power-platform"
+    }
+  ]
+}

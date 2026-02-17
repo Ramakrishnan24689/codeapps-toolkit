@@ -1,0 +1,11 @@
+{
+  "name": "codeapps-toolkit",
+  "description": "Comprehensive toolkit for Power Apps Code Apps development - specialized agents, workflow skills, and code generation for React + TypeScript + Power Platform",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ramakrishnan Raman"
+  },
+  "homepage": "https://github.com/ramakrishnan24689/codeapps-toolkit#readme",
+  "repository": "https://github.com/ramakrishnan24689/codeapps-toolkit",
+  "license": "MIT"
+}
